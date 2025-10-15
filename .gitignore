@@ -43,3 +43,5 @@ next-env.d.ts
 /lib/private.key
 /lib/generated/prisma
 /lib/generated/prisma
+
+NEON_PASSWORD=npg_blsvLMQ4h6UB

@@ -12,11 +12,11 @@ const isProtectedRoute = createRouteMatcher([
 
 export default clerkMiddleware(async (auth, req) => {
 
-  const { authObject } = await auth();
-  console.log(`Auth Object:`, authObject);
+  const { userId,sessionId } = await auth();
+  console.log(`User Id , Session Id: `, userId,sessionId);
   
 
-  if (!authObject && isProtectedRoute(req)) {
+  if (!userId && isProtectedRoute(req)) {
     const { redirectToSignIn } = await auth();
     return redirectToSignIn();
   }
