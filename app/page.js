@@ -1,4 +1,3 @@
-import Pricing from "@/components/Pricing";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button"
 import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -98,8 +97,6 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Pricing table */}
-          <Pricing />
 
           <div>
             <Card className="mt-12 bg-muted/20 border-emerald-900/30">
